@@ -1,8 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
-        android:icon="@mipmap/ic_launcher"
-        android:label="PaySafe Saathi"
-        android:roundIcon="@mipmap/ic_launcher"
+        android:icon="@drawable/payright_launcher"
+        android:label="PayRight"
+        android:roundIcon="@drawable/payright_launcher"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
         <activity
             android:name=".MainActivity"

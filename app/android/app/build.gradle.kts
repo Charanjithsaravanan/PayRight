@@ -51,7 +51,7 @@ flutter {
 val copyAppNamedReleaseApk = tasks.register<Copy>("copyAppNamedReleaseApk") {
     from(layout.buildDirectory.file("outputs/flutter-apk/app-release.apk"))
     into(layout.buildDirectory.dir("outputs/flutter-apk"))
-    rename { "PaySafe-Saathi.apk" }
+    rename { "PayRight.apk" }
 }
 
 tasks.matching { it.name == "assembleRelease" }.configureEach {

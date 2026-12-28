@@ -20,13 +20,9 @@ class LanguagePickerScreen extends StatelessWidget {
         appBar: AppBar(
           title: Row(
             children: [
-              Image.asset(
-                'assets/brand/paysafe_saathi_logo.png',
-                width: 36,
-                height: 36,
-              ),
+              const Icon(Icons.shield_outlined, size: 36),
               const SizedBox(width: 8),
-              const Text('PaySafe Saathi'),
+              const Text('PayRight'),
             ],
           ),
         ),
@@ -35,11 +31,10 @@ class LanguagePickerScreen extends StatelessWidget {
             padding: const EdgeInsets.all(20),
             children: [
               Center(
-                child: Image.asset(
-                  'assets/brand/paysafe_saathi_logo.png',
-                  width: 176,
-                  height: 176,
-                  semanticLabel: 'PaySafe Saathi app logo',
+                child: const Icon(
+                  Icons.shield_outlined,
+                  size: 112,
+                  semanticLabel: 'PayRight app mark',
                 ),
               ),
               const SizedBox(height: 16),

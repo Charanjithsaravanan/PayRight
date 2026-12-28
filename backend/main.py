@@ -113,7 +113,7 @@ async def lifespan(_: FastAPI):
     yield
 
 
-app = FastAPI(title="PaySafe Saathi Anonymous Reports API", lifespan=lifespan)
+app = FastAPI(title="PayRight Anonymous Reports API", lifespan=lifespan)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=os.environ.get(

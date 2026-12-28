@@ -7,19 +7,19 @@ import 'screens/home_screen.dart';
 import 'screens/language_picker_screen.dart';
 
 void main() {
-  runApp(const PaySafeSaathiApp());
+  runApp(const PayRightApp());
 }
 
-class PaySafeSaathiApp extends StatelessWidget {
-  const PaySafeSaathiApp({super.key});
+class PayRightApp extends StatelessWidget {
+  const PayRightApp({super.key});
 
   Widget _languagePicker() => LanguagePickerScreen(
-        buildHome: (language) => SaathiHome(language: language),
+        buildHome: (language) => PayRightHome(language: language),
       );
 
   @override
   Widget build(BuildContext context) => MaterialApp(
-        title: 'PaySafe Saathi',
+        title: 'PayRight',
         theme: ThemeData(
           colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF176B57)),
           useMaterial3: true,
@@ -31,16 +31,16 @@ class PaySafeSaathiApp extends StatelessWidget {
       );
 }
 
-class SaathiHome extends StatefulWidget {
-  const SaathiHome({super.key, required this.language});
+class PayRightHome extends StatefulWidget {
+  const PayRightHome({super.key, required this.language});
 
   final String language;
 
   @override
-  State<SaathiHome> createState() => _SaathiHomeState();
+  State<PayRightHome> createState() => _PayRightHomeState();
 }
 
-class _SaathiHomeState extends State<SaathiHome> {
+class _PayRightHomeState extends State<PayRightHome> {
   StreamSubscription<List<SharedMediaFile>>? _sharedMediaSubscription;
 
   @override

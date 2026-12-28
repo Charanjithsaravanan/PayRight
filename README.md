@@ -1,6 +1,6 @@
-# PaySafe Saathi
+# PayRight
 
-PaySafe Saathi is an offline-first prototype that helps people in India check
+PayRight is an offline-first prototype that helps people in India check
 suspicious UPI-related messages before authorizing a payment or sharing a PIN.
 It supports English, Hindi, Telugu, Tamil, Hinglish, Tanglish, and Tenglish.
 
@@ -63,10 +63,9 @@ cd app
 flutter build apk --release
 ```
 
-The build produces `app/build/app/outputs/flutter-apk/PaySafe-Saathi.apk`.
-The published build is also available at
-[`releases/PaySafe-Saathi.apk`](releases/PaySafe-Saathi.apk) and as a GitHub
-Release asset.
+The build produces `app/build/app/outputs/flutter-apk/PayRight.apk`.
+The checked-in APK is available at
+[`releases/PayRight.apk`](releases/PayRight.apk).
 
 ## Documentation
 

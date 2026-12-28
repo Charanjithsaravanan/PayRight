@@ -1,4 +1,4 @@
-# PaySafe Saathi Android app
+# PayRight Android app
 
 This Flutter app checks message text and UPI QR payloads locally with a
 rule-based detector. It supports English, Hindi, Telugu, Tamil, Hinglish,
@@ -15,7 +15,7 @@ flutter run
 
 Build the Android release APK with `flutter build apk --release`. The
 app-named APK is written to
-`build/app/outputs/flutter-apk/PaySafe-Saathi.apk`.
+`build/app/outputs/flutter-apk/PayRight.apk`.
 
 For the complete architecture, model/data workflow, API and dashboard setup,
 and safety limitations, see [the project documentation](../docs/README.md).

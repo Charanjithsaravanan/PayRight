@@ -3,7 +3,7 @@ import 'package:paysafe_saathi/main.dart';
 
 void main() {
   testWidgets('starts at language picker', (tester) async {
-    await tester.pumpWidget(const PaySafeSaathiApp());
+    await tester.pumpWidget(const PayRightApp());
 
     expect(find.text('Choose your language'), findsOneWidget);
     expect(find.text('English'), findsOneWidget);

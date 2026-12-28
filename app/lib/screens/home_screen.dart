@@ -77,7 +77,7 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) => Scaffold(
         appBar: AppBar(
-          title: const Text('PaySafe Saathi'),
+          title: const Text('PayRight'),
           actions: [
             TextButton(
               onPressed: () => Navigator.of(context).pushReplacementNamed('/language'),
@@ -139,7 +139,7 @@ class _HomeScreenState extends State<HomeScreen> {
               ),
               const SizedBox(height: 8),
               const Text(
-                'Share a message to PaySafe Saathi from another app to check it here.',
+                'Share a message to PayRight from another app to check it here.',
                 textAlign: TextAlign.center,
               ),
             ],

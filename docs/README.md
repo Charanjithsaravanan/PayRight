@@ -1,8 +1,6 @@
-# PaySafe Saathi
+# PayRight
 
-![PaySafe Saathi logo](../app/assets/brand/paysafe_saathi_logo.png)
-
-PaySafe Saathi is an offline-first prototype that helps people in India pause
+PayRight is an offline-first prototype that helps people in India pause
 and check suspicious UPI-related messages before they authorize a payment or
 share a PIN. It is designed for English, Hindi, Telugu, Tamil, and
 transliterated Hinglish, Tanglish, and Tenglish.
@@ -28,8 +26,7 @@ a bank service or a guarantee that a message is safe.
 ## User journey
 
 1. **Choose a language.** Select English, Hindi, Telugu, Tamil, Hinglish,
-   Tanglish, or Tenglish. The supplied PaySafe Saathi logo appears in the app
-   and as the Android launcher icon.
+  Tanglish, or Tenglish. A shield mark identifies the app.
 2. **Bring in a message.** Paste it, share it from another app, or scan a UPI
    payment QR code.
 3. **Check on-device.** The Flutter app sends the content to its local rules
@@ -248,16 +245,14 @@ flutter build apk --release
 The build produces the standard Flutter output and an app-named copy:
 
 - `app/build/app/outputs/flutter-apk/app-release.apk`
-- `app/build/app/outputs/flutter-apk/PaySafe-Saathi.apk`
+- `app/build/app/outputs/flutter-apk/PayRight.apk`
 
-The published APK is also checked in at
-[`releases/PaySafe-Saathi.apk`](../releases/PaySafe-Saathi.apk) and attached to
-the GitHub Release. It is about 65 MB and increases the repository clone size.
-The installed launcher label is **PaySafe Saathi**. Install from the `app/`
+The checked-in APK is [`releases/PayRight.apk`](../releases/PayRight.apk).
+The installed launcher label is **PayRight**. Install from the `app/`
 directory on a connected Android device with:
 
 ```bash
-adb install -r build/app/outputs/flutter-apk/PaySafe-Saathi.apk
+adb install -r build/app/outputs/flutter-apk/PayRight.apk
 ```
 
 ### Run the aggregate API and dashboard

@@ -114,10 +114,10 @@ function App() {
   return (
     <main className="dashboard">
       <header className="topbar">
-        <a className="brand" href="/" aria-label="PaySafe Saathi dashboard home">
-          <span className="brand-mark">PS</span>
+        <a className="brand" href="/" aria-label="PayRight dashboard home">
+          <span className="brand-mark">PR</span>
           <span>
-            <strong>PaySafe Saathi</strong>
+            <strong>PayRight</strong>
             <small>Scam shield · bank view</small>
           </span>
         </a>
@@ -135,7 +135,7 @@ function App() {
           <p className="eyebrow">ANONYMOUS COMMUNITY SIGNALS</p>
           <h1>Scam activity at a glance</h1>
           <p className="intro-copy">
-            Regional trends reported by Saathi users. Message text and personal identifiers are never collected.
+            Regional trends reported by PayRight users. Message text and personal identifiers are never collected.
           </p>
         </div>
         <div className="updated">Auto-refreshes every 10 seconds{lastUpdated && ` · Updated ${lastUpdated.toLocaleTimeString()}`}</div>
