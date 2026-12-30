@@ -66,6 +66,8 @@ flutter build apk --release
 The build produces `app/build/app/outputs/flutter-apk/PayRight.apk`.
 The checked-in APK is available at
 [`releases/PayRight.apk`](releases/PayRight.apk).
+The website also includes an **Get the Android app** download button; its APK
+is served from `dashboard/public/PayRight.apk`.
 
 ## Documentation
 

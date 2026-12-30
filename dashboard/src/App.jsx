@@ -310,8 +310,10 @@ function HomeExperience({ setView }) {
           <p className="intro-copy">A calmer way to handle suspicious messages, unfamiliar links, and unexpected payment requests.</p>
           <div className="home-actions">
             <button type="button" className="primary-button" onClick={() => setView("shield")}>Open scam shield <span aria-hidden="true">↗</span></button>
+            <a className="primary-button app-download-button" href={`${import.meta.env.BASE_URL}PayRight.apk`} download="PayRight.apk" aria-label="Download the PayRight Android app APK">Get the Android app <span aria-hidden="true">↓</span></a>
             <button type="button" className="home-text-link" onClick={() => setView("signals")}>Explore community signals <span aria-hidden="true">↓</span></button>
           </div>
+          <p className="download-note">Android app · APK download · 7 supported languages</p>
         </div>
         <div className="home-art interactive-art" onPointerMove={tiltArt} onPointerLeave={resetArt}>
           <svg className="safety-illustration" viewBox="0 0 500 480" role="img" aria-labelledby="safety-art-title safety-art-desc">

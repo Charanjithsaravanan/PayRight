@@ -217,6 +217,8 @@ footer { display: flex; justify-content: space-between; gap: 16px; margin-top: 1
 .home-hero .intro-copy { max-width: 45ch; }
 .home-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 18px; margin-top: 27px; }
 .home-actions .primary-button { min-height: 49px; padding-inline: 17px; font-size: 12px; }
+.app-download-button { text-decoration: none; }
+.download-note { margin: 10px 0 0; color: var(--muted-soft); font-size: 10px; }
 .home-text-link { padding: 8px 0; border: 0; border-bottom: 1px solid currentColor; background: transparent; color: var(--ink); font-size: 11px; }
 .home-text-link span { display: inline-block; margin-left: 8px; color: var(--blue); }
 .motion-on .home-text-link:hover span { transform: translateY(3px); transition: transform 180ms steps(5); }
@@ -281,7 +283,8 @@ footer { display: flex; justify-content: space-between; gap: 16px; margin-top: 1
   .brand { min-width: 175px; }
   .side-nav { display: none; }
   .dashboard { padding: 55px 22px 25px; }
-  .mobile-nav { display: flex; gap: 5px; padding: 11px 0 8px; border-bottom: 1px solid var(--ink); }
+  .mobile-nav { display: flex; gap: 5px; overflow-x: auto; padding: 11px 0 8px; border-bottom: 1px solid var(--ink); scrollbar-width: none; }
+  .mobile-nav::-webkit-scrollbar { display: none; }
   .mobile-nav button { min-height: 32px; padding: 0 10px; border: 1px solid transparent; background: transparent; color: var(--muted); font-size: 10px; }
   .mobile-nav button.is-active { border-color: var(--ink); background: var(--ink); color: var(--sodium); font-weight: 600; }
   .shield-page { padding-top: 30px; }

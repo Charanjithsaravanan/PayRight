@@ -287,7 +287,9 @@ npm run dev
 Open the Vite URL (usually `http://localhost:5173`). The dashboard defaults to
 the API at `http://localhost:8000`; override it with
 `VITE_API_BASE_URL=http://localhost:8000 npm run dev` when needed. Create the
-production bundle with `npm run build`.
+production bundle with `npm run build`. The website layout supports Android
+phone browsers, and its home page downloads the current APK from
+`dashboard/public/PayRight.apk`.
 
 ## API fields
 
