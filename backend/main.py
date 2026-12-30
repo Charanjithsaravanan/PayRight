@@ -113,7 +113,12 @@ async def lifespan(_: FastAPI):
     yield
 
 
-app = FastAPI(title="PayRight Anonymous Reports API", lifespan=lifespan)
+app = FastAPI(
+    title="PayRight Anonymous Reports API",
+    lifespan=lifespan,
+    docs_url="/api/docs",
+    openapi_url="/api/openapi.json",
+)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=os.environ.get(
@@ -143,12 +148,12 @@ def _validate_categories(report: ReportInput):
         raise HTTPException(status_code=422, detail="Unsupported language")
 
 
-@app.get("/health")
+@app.get("/api/health")
 def health():
     return {"status": "ok"}
 
 
-@app.post("/report", status_code=201)
+@app.post("/api/report", status_code=201)
 def create_report(report: ReportInput):
     _validate_categories(report)
     timestamp = datetime.now(timezone.utc).isoformat()
@@ -163,7 +168,7 @@ def create_report(report: ReportInput):
     return {"id": cursor.lastrowid, "accepted": report.count, "created_at": timestamp}
 
 
-@app.get("/stats")
+@app.get("/api/stats")
 def get_stats(
     limit: Annotated[int, Query(ge=1, le=100)] = 20,
 ):
@@ -203,7 +208,7 @@ def get_stats(
     }
 
 
-@app.get("/blocklist")
+@app.get("/api/blocklist")
 def get_blocklist():
     with connect() as connection:
         entries = connection.execute(

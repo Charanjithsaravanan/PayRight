@@ -12,7 +12,7 @@ import {
   YAxis,
 } from "recharts";
 
-const API_BASE = (import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8000").replace(/\/$/, "");
+const API_BASE = (import.meta.env.VITE_API_BASE_URL || "/api").replace(/\/$/, "");
 const COLORS = ["#a96e28", "#c96643", "#5f8050", "#8265a5", "#d8aa42", "#4a8a88", "#845f43"];
 const TYPE_LABELS = {
   collect_request: "Collect request",

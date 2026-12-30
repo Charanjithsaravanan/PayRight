@@ -177,9 +177,9 @@ It does not call the baseline, transformer notebook, or backend API.
 The backend and dashboard are a separate monitoring demonstration:
 
 1. A report client submits aggregate metadata such as region, scam category,
-   language, and count to `POST /report`.
+   language, and count to `POST /api/report`.
 2. FastAPI validates and stores the aggregate in SQLite.
-3. The dashboard reads `GET /stats` and `GET /blocklist` and refreshes about
+3. The dashboard reads `GET /api/stats` and `GET /api/blocklist` and refreshes about
    every ten seconds.
 
 The mobile app does **not** submit these reports. The backend rejects message
@@ -268,12 +268,12 @@ uvicorn main:app --reload
 ```
 
 The API is available at `http://localhost:8000`; interactive documentation is
-at `http://localhost:8000/docs`. Quick health check:
+at `http://localhost:8000/api/docs`. Quick health check:
 
 ```bash
-curl http://localhost:8000/health
-curl http://localhost:8000/stats
-curl http://localhost:8000/blocklist
+curl http://localhost:8000/api/health
+curl http://localhost:8000/api/stats
+curl http://localhost:8000/api/blocklist
 ```
 
 Start the dashboard in another terminal:
@@ -284,9 +284,10 @@ npm install
 npm run dev
 ```
 
-Open the Vite URL (usually `http://localhost:5173`). The dashboard defaults to
-the API at `http://localhost:8000`; override it with
-`VITE_API_BASE_URL=http://localhost:8000 npm run dev` when needed. Create the
+Open the Vite URL (usually `http://localhost:5173`). The dashboard uses `/api`
+for its API requests; Vite proxies those requests to `http://127.0.0.1:8000`
+during local development. Set `VITE_API_BASE_URL` only when using a different
+API base URL. Create the
 production bundle with `npm run build`. The website layout supports Android
 phone browsers, and its home page downloads the current APK from
 `dashboard/public/PayRight.apk`.
@@ -302,7 +303,7 @@ languages are English, Hindi, Telugu, Tamil, Hinglish, Tanglish, and Tenglish.
 For a local API check, submit an aggregate from a separate terminal:
 
 ```bash
-curl -X POST http://localhost:8000/report \
+curl -X POST http://localhost:8000/api/report \
   -H 'Content-Type: application/json' \
   -d '{"region":"Delhi","scam_type":"collect_request","language":"Hindi","count":1}'
 ```
