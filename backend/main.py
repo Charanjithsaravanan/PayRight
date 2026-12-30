@@ -12,12 +12,12 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, ConfigDict, Field
 
 
-DATABASE_PATH = Path(
-    os.environ.get(
-        "PAYSAFE_DATABASE",
-        str(Path(__file__).resolve().parent / "paysafe.db"),
-    )
+DEFAULT_DATABASE_PATH = (
+    Path("/tmp/paysafe.db")
+    if os.environ.get("VERCEL")
+    else Path(__file__).resolve().parent / "paysafe.db"
 )
+DATABASE_PATH = Path(os.environ.get("PAYSAFE_DATABASE", str(DEFAULT_DATABASE_PATH)))
 SCAM_TYPES = {
     "collect_request",
     "kyc_expiry",
